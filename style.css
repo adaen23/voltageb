@@ -151,3 +151,4 @@ header nav { justify-self:end; }
   .draai { grid-column:1 / -1; grid-row:2; justify-self:center; width:130px; }
 }
 @media (prefers-reduced-motion: reduce) { .draai span, .achtergrond::before, .drijver { animation:none !important; } }
+.thumbs button { flex:0 1 84px; min-width:0; }
